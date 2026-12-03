@@ -13,7 +13,7 @@
 App Store 출시
 
 - **소개:** 빈티지 셀러가 옷을 촬영하는 동시에 실측 치수를 확인하고, 판매에 필요한 상품 정보를 준비하도록 돕는 iPhone 앱입니다.
-- **담당:** 팀 PM, 상세 촬영 화면 개발 및 16:9 미리보기 개선.
+- **담당:** 팀 PM, 상세 촬영 화면 개발
 
 [![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)](https://github.com/DeveloperAcademy-POSTECH/2026-C6-M11-Dobby) [![App Store](https://img.shields.io/badge/App_Store-0D69D7?style=flat-square&logo=appstore&logoColor=white)](https://apps.apple.com/kr/app/id6823445800) [![Web](https://img.shields.io/badge/Web-225B52?style=flat-square)](https://developeracademy-postech.github.io/2026-C6-M11-Dobby-Web/)
 
